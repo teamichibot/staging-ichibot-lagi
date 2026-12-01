@@ -30,6 +30,8 @@ export type Product = {
    * follows the site theme. Takes precedence over `screenshot`.
    */
   replica?: 'energy' | 'equipment' | 'plantation' | 'vision' | 'custom'
+  /** External page for "Learn more"; replaces the on-site product page. */
+  href?: string
   /** Label for the panel's WhatsApp button; defaults to Request a demo. */
   cta?: string
   /** Illustrative fallback, used only until a real screenshot exists. */
@@ -41,6 +43,23 @@ export type Product = {
 }
 
 export const products: Product[] = [
+  {
+    key: 'vision',
+    slug: 'netra-box',
+    name: 'NETRA Box',
+    desc: 'Not just recording, understanding. A real AI device that plugs into the CCTV you already have and turns it into visitor counts, alerts and reports. Nine ready-made detections, video stays at your site.',
+    included: 'NETRA Box (Starter: 5 cameras, Advance: 15 cameras), 9 ready-made detections, NETRA Online dashboard',
+    proofLabel: 'Proven at',
+    proof: ['Pertamina: PPE detection', 'Pertamina: PPE and oil spill detection'],
+    href: 'https://netra.ichibot.id',
+    deploymentTime: 'Live in [X] weeks',
+    replica: 'vision',
+    mock: {
+      top: 'Gate 3, CCTV-07',
+      metrics: [['97%', 'PPE compliance'], ['2', 'Violations today'], ['12', 'Cameras']],
+      line: [20, 22, 18, 24, 20, 26, 22, 18, 20, 16, 22, 18],
+    },
+  },
   {
     key: 'energy',
     slug: 'smart-energy-monitoring',
@@ -94,22 +113,6 @@ export const products: Product[] = [
     },
   },
   {
-    key: 'vision',
-    slug: 'ai-vision-engine',
-    name: 'AI Vision Engine',
-    desc: 'Turn existing CCTV into automatic inspectors for PPE compliance, safety zones and oil spill detection.',
-    included: 'Edge AI unit, pre-trained models, alert dashboard',
-    proofLabel: 'Proven at',
-    proof: ['Pertamina: PPE detection', 'Pertamina: PPE and oil spill detection'],
-    deploymentTime: 'Live in [X] weeks',
-    replica: 'vision',
-    mock: {
-      top: 'Gate 3, CCTV-07',
-      metrics: [['97%', 'PPE compliance'], ['2', 'Violations today'], ['12', 'Cameras']],
-      line: [20, 22, 18, 24, 20, 26, 22, 18, 20, 16, 22, 18],
-    },
-  },
-  {
     key: 'custom',
     slug: 'custom',
     name: 'Custom',
@@ -150,9 +153,9 @@ const productsId: Record<Product['key'], Partial<Product>> = {
     proof: ['Perkebunan kelapa sawit, sedang berjalan'],
   },
   vision: {
-    name: 'AI Vision Engine',
-    desc: 'Ubah CCTV yang sudah ada menjadi inspektor otomatis untuk kepatuhan APD, zona keselamatan, dan deteksi tumpahan minyak.',
-    included: 'Unit edge AI, model siap pakai, dashboard peringatan',
+    name: 'NETRA Box',
+    desc: 'Tak sekadar merekam, tapi memahami. Perangkat AI nyata yang tersambung ke CCTV yang sudah ada dan mengubahnya menjadi hitungan pengunjung, peringatan, dan laporan. Sembilan deteksi siap pakai, video tetap di lokasi Anda.',
+    included: 'NETRA Box (Starter: 5 kamera, Advance: 15 kamera), 9 deteksi siap pakai, dashboard NETRA Online',
     proofLabel: 'Terbukti di',
     proof: ['Pertamina: deteksi APD', 'Pertamina: deteksi APD dan tumpahan minyak'],
     deploymentTime: 'Aktif dalam [X] minggu',

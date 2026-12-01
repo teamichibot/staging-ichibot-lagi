@@ -13,7 +13,7 @@ import PostImage from '../components/PostImage.astro'
 import EnergyDashboard from '../components/EnergyDashboard.astro'
 import EquipmentDashboard from '../components/EquipmentDashboard.astro'
 import PlantationDashboard from '../components/PlantationDashboard.astro'
-import VisionDashboard from '../components/VisionDashboard.astro'
+import NetraDashboard from '../components/NetraDashboard.astro'
 import CustomDashboard from '../components/CustomDashboard.astro'
 import type { Product } from '../data/products'
 import { productIcons } from '../data/product-icons'
@@ -95,7 +95,7 @@ const schema = {
   <section class="page-body">
     <div class="wrap">
       <figure class="shot-frame replica-frame product-shot">
-        {p.replica === 'energy' ? <EnergyDashboard /> : p.replica === 'equipment' ? <EquipmentDashboard /> : p.replica === 'plantation' ? <PlantationDashboard /> : p.replica === 'custom' ? <CustomDashboard /> : <VisionDashboard />}
+        {p.replica === 'energy' ? <EnergyDashboard /> : p.replica === 'equipment' ? <EquipmentDashboard /> : p.replica === 'plantation' ? <PlantationDashboard /> : p.replica === 'custom' ? <CustomDashboard /> : <NetraDashboard />}
       </figure>
     </div>
   </section>

@@ -7,7 +7,7 @@ import { productIcons } from '../data/product-icons'
 import EnergyDashboard from './EnergyDashboard.astro'
 import EquipmentDashboard from './EquipmentDashboard.astro'
 import PlantationDashboard from './PlantationDashboard.astro'
-import VisionDashboard from './VisionDashboard.astro'
+import NetraDashboard from './NetraDashboard.astro'
 import CustomDashboard from './CustomDashboard.astro'
 
 const icons = productIcons
@@ -79,7 +79,7 @@ function sparkPoints(values: number[]) {
                 ) : p.replica === 'custom' ? (
                   <CustomDashboard />
                 ) : (
-                  <VisionDashboard />
+                  <NetraDashboard />
                 )}
               </figure>
             ) : p.screenshot ? (
@@ -134,7 +134,7 @@ function sparkPoints(values: number[]) {
               <div class="panel-text">
                 <h3>{p.name}</h3>
                 <p class="desc">{p.desc}</p>
-                <a class="panel-more" href={localize(`/products/${p.slug}`, lang)}>{t.more}</a>
+                <a class="panel-more" href={p.href ?? localize(`/products/${p.slug}`, lang)} {...(p.href ? { target: '_blank', rel: 'noopener' } : {})}>{t.more}</a>
               </div>
               <a class="btn primary" href={demoLink(p.name, lang)} target="_blank" rel="noopener">{p.cta ?? t.demo}</a>
             </div>

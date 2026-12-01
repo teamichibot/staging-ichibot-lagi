@@ -7,7 +7,7 @@
 - Smart energy monitoring: kWh, peak load and power quality per transformer, panel and line, in real time. Proven at Toyota Indonesia (2 MVA transformer) and Penerbit Erlangga (electricity substation).
 - Smart equipment monitoring: pressure, temperature, vibration and status of compressors, pumps and vehicles. Proven at Toyota Indonesia (Kaeser compressor), Pertamina (vehicle tilt and pitch) and PT Garam (main pump automation).
 - Smart plantation system: solar-powered soil monitoring over LoRa for oil palm plantations with no grid or signal. Pilot running.
-- AI Vision Engine: existing CCTV turned into automatic inspectors for PPE compliance, safety zones and oil spill detection. Proven at Pertamina.
+- NETRA Box (netra.ichibot.id): an AI device that turns existing CCTV into visitor counts, alerts and reports, with nine ready-made detections. Proven at Pertamina (PPE detection).
 - Custom: systems built for a specific purpose, from the sensors on the machines to the dashboard, scoped after a site survey.
 
 ## What Ichibot delivers
