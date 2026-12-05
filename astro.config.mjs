@@ -8,6 +8,10 @@ import tailwindcss from '@tailwindcss/vite'
 // to publish changes live, with no rebuild step. See the amendments in CLAUDE.md.
 export default defineConfig({
   site: 'https://www.ichibot.id',
+  redirects: {
+    '/products/ai-vision-engine': { status: 301, destination: 'https://netra.ichibot.id/' },
+    '/id/products/ai-vision-engine': { status: 301, destination: 'https://netra.ichibot.id/' },
+  },
   output: 'server',
   // Vercel Web Analytics (visitors, page views): the old Next.js site sent
   // them through <Analytics />; without this the dashboard reads zero.

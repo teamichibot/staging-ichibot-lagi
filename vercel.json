@@ -3,10 +3,6 @@
   "framework": "astro",
   "buildCommand": "astro build",
   "installCommand": "npm install",
-  "redirects": [
-    { "source": "/products/ai-vision-engine", "destination": "https://netra.ichibot.id", "permanent": false },
-    { "source": "/id/products/ai-vision-engine", "destination": "https://netra.ichibot.id", "permanent": false }
-  ],
   "headers": [
     {
       "source": "/(.*)",
